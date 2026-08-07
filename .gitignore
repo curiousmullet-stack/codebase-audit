@@ -1,0 +1,18 @@
+# Build output
+dist/
+
+# Audit output, in case the skill is ever run from inside this repo
+*_AUDIT_*/
+*_AUDIT_RUNBOOK.md
+findings.jsonl
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+
+# Editors and OS
+.DS_Store
+._*
+.idea/
+.vscode/
